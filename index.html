@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juliana & Afonso's Best Food of Year</title>
+  <link rel="stylesheet" href="/assets/main.css">
+</head>
+<body>
+<div class="header">
+  <div class="header-content">
+    <img src="/assets/logo.png" alt="Juliana & Afonso's Best Food of Year" class="header-logo"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+    <div style="display: none;">
+      <h1 style="font-size: 4rem; margin-bottom: 20px; color: #DAA520; text-shadow: 0 0 20px rgba(218, 165, 32, 0.5); font-weight: 300; letter-spacing: 2px;">
+        Juliana & Afonso's</h1>
+      <div
+          style="font-size: 2.5rem; color: #DAA520; opacity: 0.9; font-style: italic; text-shadow: 0 0 10px rgba(218, 165, 32, 0.3);">
+        Best Food of the Year
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  {% for yearData in winners.years %}
+  <div class="year-section">
+    <h2 class="year-title">Edição {{ yearData.year }}</h2>
+
+    {% for category in yearData.categories %}
+    <div class="category">
+      <h3 class="category-title">
+        {% if category.id == "restaurante" %}🍛 Restaurante{% endif %}
+        {% if category.id == "bebida" %}🧋 Bebida{% endif %}
+        {% if category.id == "sobremesa" %}🍰 Sobremesa{% endif %}
+        {% if category.id == "fastfood" %}🍔 Fast Food{% endif %}
+        {{ category.title }}
+      </h3>
+      <div class="winners">
+        {% for winner in category.winners %}
+        {% if winner.link %}
+        <a href="{{ winner.link }}" target="_blank" rel="noopener noreferrer" class="winner-card-link">
+        {% endif %}
+          <div class="winner-card {% if winner.place == 1 %}first-place{% endif %}">
+            <div class="place-badge">{% if winner.place == 1 %}🏆 {% endif %}{{ winner.place }}º Lugar</div>
+            <div class="photo-placeholder">
+
+              {% if winner.image %}
+                <img src="{{ winner.image }}" alt="{{ winner.title }}">
+              {% else %}
+                {{ winner.emoji }}
+              {% endif %}
+            </div>
+            <div class="winner-info">
+              {% if winner.dish %}
+                <h3>{{ winner.dish }}</h3>
+                <p class="dish-name">{{ winner.name }}</p>
+              {% else %}
+                <h3>{{ winner.name }}</h3>
+              {% endif %}
+              {% if winner.location %}
+              <p>{{ winner.location }}</p>
+              {% endif %}
+            </div>
+          </div>
+        {% if winner.link %}
+        </a>
+        {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+</body>
+</html>
+

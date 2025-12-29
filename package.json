@@ -1,0 +1,16 @@
+{
+  "name": "foty",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "type": "module",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "sass": "^1.93.2"
+  },
+  "scripts": {
+    "start": "eleventy --formats=scss,html --serve",
+    "build": "eleventy --formats=scss,html"
+  },
+  "private": true
+}
