@@ -12,7 +12,7 @@
               "dish": "Dijon",
               "emoji": "🥩",
               "link": "https://maps.app.goo.gl/p8Z57LqaqfnJaYLq7",
-              "image": "/assets/items/file-beco.jpg"
+              "image": "assets/items/file-beco.jpg"
             },
             {
               "place": 2,
@@ -53,7 +53,7 @@
               "name": "Hell's Kitchen",
               "dish": "Sticky Toffee Pudding",
               "emoji": "🍮",
-              "image": "/assets/items/sticky-toffee-pudding.jpg",
+              "image": "assets/items/sticky-toffee-pudding.jpg",
               "link": "https://www.instagram.com/p/CwXKXoQvY6E/"
             },
             {
@@ -340,7 +340,7 @@
               "name": "Wildwood",
               "dish": "Sticky Toffee Pudding",
               "emoji": "🍮",
-              "image": "/assets/items/sticky-toffee-pudding.jpg",
+              "image": "assets/items/sticky-toffee-pudding.jpg",
               "link": "https://maps.app.goo.gl/JvmjwjsXDJQoADHp8"
             },
             {
@@ -348,14 +348,14 @@
               "name": "Brussels Heart of Chocolate Lastarria",
               "dish": "Fondue Chocolate Ruby",
               "emoji": "🍫",
-              "image": "/assets/items/fondue-chocolate-ruby.jpg",
+              "image": "assets/items/fondue-chocolate-ruby.jpg",
               "link": "https://maps.app.goo.gl/VDmrjTPTFxPzSiqt8"
             },
             {
               "place": 3,
               "name": "Paris - França",
               "dish": "Macarons",
-              "image": "/assets/items/macarons.jpg",
+              "image": "assets/items/macarons.jpg",
               "emoji": "🥐",
               "link": "https://maps.app.goo.gl/k9yxhnX257W2t9NQ7"
             },
@@ -363,7 +363,7 @@
               "place": 4,
               "name": "Buono",
               "dish": "Sorvete",
-              "image": "/assets/items/buono.webp",
+              "image": "assets/items/buono.webp",
               "emoji": "🍰",
               "link": "https://maps.app.goo.gl/j9TqRJMWDjDt6nCbA"
             }
