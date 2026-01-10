@@ -83,9 +83,14 @@ body {
   font-size: 3.5rem;
   color: $color-gold;
   margin-bottom: 50px;
+  margin-left: -40px;
+  margin-right: -40px;
   font-weight: bold;
-  position: relative;
-  padding-bottom: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 20px 40px;
+  background: linear-gradient(135deg, $color-bg-dark 0%, $color-bg-darker 100%);
   text-shadow: 0 2px 10px rgba($color-gold, 0.3);
 
   &::after {
@@ -111,9 +116,15 @@ body {
   font-size: 2rem;
   color: $color-gold;
   margin-bottom: 30px;
-  padding-left: 20px;
+  margin-left: -40px;
+  margin-right: -40px;
+  padding: 15px 20px 15px 35px;
   border-left: 5px solid $color-gold;
   text-shadow: 0 2px 5px rgba($color-gold, 0.2);
+  position: sticky;
+  top: 105px;
+  z-index: 90;
+  background: linear-gradient(135deg, $color-bg-dark 0%, $color-bg-darker 100%);
 }
 
 .winners {
@@ -266,6 +277,11 @@ body {
     color: $color-gold-dark;
     font-weight: 500;
   }
+
+  .flag {
+    font-style: normal;
+    margin-left: 4px;
+  }
 }
 
 // Links
@@ -306,6 +322,16 @@ body {
 
   .year-title {
     font-size: 2.5rem;
+    padding: 15px 20px;
+    margin-left: -20px;
+    margin-right: -20px;
+  }
+
+  .category-title {
+    top: 75px;
+    padding: 10px 15px 10px 15px;
+    margin-left: -20px;
+    margin-right: -20px;
   }
 
   .winners {

@@ -53,10 +53,10 @@
             </div>
             <div class="winner-info">
               {% if winner.dish %}
-                <h3>{{ winner.dish }}</h3>
-                <p class="dish-name">{{ winner.name }}</p>
+                <h3>{{ winner.name }}{% if winner.flag %} <span class="flag">{{ winner.flag }}</span>{% endif %}</h3>
+                <p class="dish-name">{{ winner.dish }}</p>
               {% else %}
-                <h3>{{ winner.name }}</h3>
+                <h3>{{ winner.name }}{% if winner.flag %} <span class="flag">{{ winner.flag }}</span>{% endif %}</h3>
               {% endif %}
               {% if winner.location %}
               <p>{{ winner.location }}</p>

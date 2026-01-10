@@ -8,40 +8,48 @@
           "winners": [
             {
               "place": 1,
-              "name": "Beco Gastronômico",
+              "name": "O Beco Gastronômico",
               "dish": "Dijon",
               "emoji": "🥩",
               "link": "https://maps.app.goo.gl/p8Z57LqaqfnJaYLq7",
-              "image": "assets/items/file-beco.jpg"
+              "image": "assets/items/file-beco.jpg",
+              "flag": "🇧🇷"
             },
             {
               "place": 2,
-              "name": "Alta Vista",
-              "dish": "Filé à Poivre e Macarrão com Abóbora",
+              "name": "Alta Vista Café e Confeitaria",
+              "dish": "Filé à Poivre / Macarrão com Abóbora",
               "emoji": "🍝",
-              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5"
+              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5",
+              "flag": "🇧🇷",
+              "image": "assets/items/file-poivre-alta-vista.jpg"
             },
             {
               "place": 3,
               "name": "Bordeux Vinhos Ipiranga",
               "dish": "Risoto",
               "emoji": "🍚",
-              "link": "https://maps.app.goo.gl/Kr1wFRMMRKv9F7cr8"
+              "link": "https://maps.app.goo.gl/Kr1wFRMMRKv9F7cr8",
+              "flag": "🇧🇷",
+              "image": "assets/items/risoto-bordeaux.jpg"
             },
             {
               "place": 4,
               "name": "Armazém Bertolotti",
               "dish": "Galinhada",
               "link": "https://maps.app.goo.gl/9oEBND67XJaUryoVA",
-              "emoji": "🍗"
+              "emoji": "🍗",
+              "flag": "🇧🇷",
+              "image": "assets/items/galinhada-bertolotti.jpg"
             },
             {
               "place": 5,
-              "name": "Casa Santa Clara",
+              "name": "Restaurante Casa Santa Clara",
               "dish": "Posta Negra",
               "emoji": "🍱",
               "flag": "🇨🇴",
-              "link": "https://maps.app.goo.gl/duhNsLv2HqDkxqSo9"
+              "link": "https://maps.app.goo.gl/duhNsLv2HqDkxqSo9",
+              "image": "assets/items/posta-negra-casa-santa-clara.jpg"
             }
           ]
         },
@@ -50,39 +58,48 @@
           "winners": [
             {
               "place": 1,
-              "name": "Hell's Kitchen",
+              "name": "Gordon Ramsay Hell's Kitchen",
               "dish": "Sticky Toffee Pudding",
               "emoji": "🍮",
-              "image": "assets/items/sticky-toffee-pudding.jpg",
-              "link": "https://www.instagram.com/p/CwXKXoQvY6E/"
+              "link": "https://maps.app.goo.gl/CwZVrYdGLG1Ujeka9",
+              "flag": "🇺🇸",
+              "image": "assets/items/sticky-toffee-pudding-hells-kitchen.jpg"
             },
             {
               "place": 2,
-              "name": "Alta Vista",
+              "name": "Alta Vista Café e Confeitaria",
               "dish": "Brigadeiro de Laranja",
               "emoji": "🍊",
-              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5"
+              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5",
+              "flag": "🇧🇷",
+              "image": "assets/items/brigadeiro-laranja.jpg"
             },
             {
               "place": 3,
               "name": "Armazém Bertolotti",
               "dish": "Sorvete Romeu e Julieta",
               "emoji": "🍦",
-              "link": "https://maps.app.goo.gl/9oEBND67XJaUryoVA"
+              "link": "https://maps.app.goo.gl/9oEBND67XJaUryoVA",
+              "flag": "🇧🇷",
+              "image": "assets/items/sorvete-romeu-julieta.jpg"
             },
             {
               "place": 4,
-              "name": "Dom Macedo",
+              "name": "Don Macedo Carne & Vinho",
               "dish": "Brigadeiro Brulé",
               "emoji": "🍫",
-              "link": "https://maps.app.goo.gl/aUcVM3wLQmBqsqU49"
+              "link": "https://maps.app.goo.gl/aUcVM3wLQmBqsqU49",
+              "flag": "🇧🇷",
+              "image": "assets/items/brigadeiro-brule.jpg"
             },
             {
               "place": 5,
-              "name": "Parque Bryant",
-              "dish": "No Chewing Allowed",
+              "name": "No Chewing Allowed",
+              "dish": "French Truffles",
               "emoji": "🍫",
-              "link": "https://maps.app.goo.gl/2VuRsCxTChWq9yUz9"
+              "link": "https://maps.app.goo.gl/2VuRsCxTChWq9yUz9",
+              "flag": "🇺🇸",
+              "image": "assets/items/french-truffles.jpg"
             }
           ]
         },
@@ -92,37 +109,47 @@
             {
               "place": 1,
               "name": "Cheshire",
-              "dish": "Café",
+              "dish": "Capuccino",
               "emoji": "☕",
-              "link": "https://maps.app.goo.gl/sKW75MoPMJiGtRQ16"
+              "link": "https://maps.app.goo.gl/sKW75MoPMJiGtRQ16",
+              "flag": "🇺🇸",
+              "image": "assets/items/capuccino-cheshire.jpg"
             },
             {
               "place": 2,
-              "name": "Alta Vista",
+              "name": "Alta Vista Café e Confeitaria",
               "dish": "Chocolate Quente",
-              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5"
+              "link": "https://maps.app.goo.gl/pzBGFmNeSpo4a3Zq5",
+              "emoji": "☕",
+              "flag": "🇧🇷",
+              "image": "assets/items/chocolate-quente-alta-vista.jpg"
             },
             {
               "place": 3,
-              "name": "Emme",
+              "name": "Emme Coffee & Tea",
               "dish": "Chocolate Quente",
               "emoji": "☕",
-              "link": "https://maps.app.goo.gl/VGMqxyekX4TV5XGA8"
+              "link": "https://maps.app.goo.gl/VGMqxyekX4TV5XGA8",
+              "flag": "🇧🇷",
+              "image": "assets/items/chocolate-quente-emme.jpg"
             },
             {
               "place": 4,
-              "dish": "Suco de Grenadine",
+              "dish": "Jugo de Corozo",
               "emoji": "🥤",
-              "name": "Casa Santa Clara",
+              "name": "Restaurante Casa Santa Clara",
               "flag": "🇨🇴",
-              "link": "https://maps.app.goo.gl/duhNsLv2HqDkxqSo9"
+              "link": "https://maps.app.goo.gl/duhNsLv2HqDkxqSo9",
+              "image": "assets/items/jugo-de-corozo.jpg"
             },
             {
               "place": 5,
-              "name": "Starbucks",
+              "name": "Starbucks Reserve Roastery",
               "dish": "Eggnog Latte",
               "emoji": "🥛",
-              "link": "https://maps.app.goo.gl/j4SLAgosbhjQVzVH9"
+              "link": "https://maps.app.goo.gl/j4SLAgosbhjQVzVH9",
+              "flag": "🇺🇸",
+              "image": "assets/items/eggnog-latte.jpg"
             }
           ]
         },
@@ -132,30 +159,47 @@
             {
               "place": 1,
               "name": "Red's Best Fish Market",
-              "dish": "Sanduíche de Lagosta",
-              "emoji": "🦞"
+              "dish": "Lobster Roll",
+              "emoji": "🦞",
+              "link": "https://maps.app.goo.gl/Q434PqWzdYmjk7bL9",
+              "flag": "🇺🇸",
+              "image": "assets/items/lobster-roll.jpg"
             },
             {
               "place": 2,
-              "name": "Australian",
+              "name": "The Australian Cafe & Bar",
               "dish": "Wrap de Frango",
-              "emoji": "🌯"
+              "emoji": "🌯",
+              "link": "https://maps.app.goo.gl/MTAmYr9xGr3QkvMZ9",
+              "flag": "🇧🇷",
+              "image": "assets/items/wrap-frango.jpg"
             },
             {
               "place": 3,
               "name": "Katz's Delicatessen",
               "dish": "Sanduíche de Brisket",
-              "emoji": "🥪"
+              "emoji": "🥪",
+              "link": "https://maps.app.goo.gl/TuZZX7QXUHzdt4Ct6",
+              "flag": "🇺🇸",
+              "image": "assets/items/sanduiche-brisket.jpg"
             },
             {
               "place": 4,
-              "name": "Pão de Queijo",
-              "emoji": "🧀"
+              "dish": "Croquete de polenta",
+              "name": "Carijó Empório e Cervejaria Artesanal",
+              "emoji": "🧀",
+              "link": "https://maps.app.goo.gl/aFdsy2a8311jkcXY9",
+              "flag": "🇧🇷",
+              "image": "assets/items/croquete-polenta.jpg"
             },
             {
               "place": 5,
-              "name": "Sanduíche de Pernil",
-              "emoji": "🥖"
+              "name": "Café Habana",
+              "dish": "Grilled Corn",
+              "emoji": "🥖",
+              "link": "https://maps.app.goo.gl/yX8D1aB2GLdWy5o28",
+              "flag": "🇺🇸",
+                "image": "assets/items/grilled-corn.jpg"
             }
           ]
         }
@@ -169,28 +213,48 @@
           "winners": [
             {
               "place": 1,
-              "name": "Bosque da Lua",
-              "emoji": "🌙"
+              "name": "Bosque da Lua Gastrobar",
+              "dish": "Risoto de Camarão",
+              "emoji": "🌙",
+              "link": "https://maps.app.goo.gl/HHGVYjG1KDJ5CTd58",
+              "flag": "🇧🇷",
+              "image": "assets/items/risoto-camarao-bosque-lua.jpg"
             },
             {
               "place": 2,
               "name": "Bacalhau na Vila",
-              "emoji": "🐟"
+              "dish": "Bacalhau à Lagareiro",
+              "link": "https://maps.app.goo.gl/mXtTVN8zP3UFYqox8",
+              "emoji": "🐟",
+              "flag": "🇵🇹",
+              "image": "assets/items/bacalhau-lagareiro.jpg"
             },
             {
               "place": 3,
-              "name": "Alho e Oleo Penedo",
-              "emoji": "🍝"
+              "name": "Ristorante Aglio e Olio",
+              "dish": "Filé a Parmegiana",
+              "link": "https://maps.app.goo.gl/3KiZmd6jBZUAxMMy9",
+              "emoji": "🍝",
+              "flag": "🇧🇷",
+              "image": "assets/items/file-parmegiana-aglio-olio.jpg"
             },
             {
               "place": 4,
               "name": "Bistro Gato Pardo",
-              "emoji": "🐱"
+              "dish": "Borrego estufado com hortelã / Arroz de camarão",
+              "emoji": "🐱",
+              "link": "https://maps.app.goo.gl/EqP45DzoLABfKpoA7",
+              "flag": "🇵🇹",
+              "image": "assets/items/arroz-camarao-lamb.jpg"
             },
             {
               "place": 5,
               "name": "Sal Gastronomia",
-              "emoji": "🧂"
+              "dish": "Menu degustação",
+              "emoji": "🧂",
+              "link": "https://maps.app.goo.gl/pHVcu8weEmX3VNF3A",
+              "flag": "🇧🇷",
+              "image": "assets/items/sal-gastronomia.jpg"
             }
           ]
         },
@@ -199,30 +263,48 @@
           "winners": [
             {
               "place": 1,
-              "name": "Borelli - Taubaté",
-              "dish": "Sorvete",
-              "emoji": "🍦"
+              "name": "Gelato Borelli",
+              "dish": "Sorvete Ginger Bread",
+              "emoji": "🍦",
+              "link": "https://maps.app.goo.gl/iBsSaK67FbiJqyKt5",
+              "flag": "🇧🇷",
+              "image": "assets/items/gelato-borelli-gingerbread.jpg"
             },
             {
               "place": 2,
-              "name": "Bachir",
-              "emoji": "🍨"
+              "name": "BACHIR Lebanese Ice Cream",
+              "dish": "Sorvete Libanês",
+              "emoji": "🍨",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/KXuAf8i6A1At6jMUA",
+              "image": "assets/items/sorvete-libanes-bachir.jpg"
             },
             {
               "place": 3,
-              "name": "Pastel de Belem",
-              "location": "Belém, Portugal",
-              "emoji": "🥧"
+              "link": "https://maps.app.goo.gl/pNeKx6XznJ6ompYX8",
+              "dish": "Pastel de Belem",
+              "name": "Pastéis de Belém",
+              "emoji": "🥧",
+              "flag": "🇵🇹",
+                "image": "assets/items/pastel-belem.jpg"
             },
             {
               "place": 4,
-              "name": "Mara Cakes",
-              "emoji": "🍰"
+              "name": "Mara Cakes Doceria",
+              "dish": "Cocada cremosa",
+              "emoji": "🍰",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/TvKwmZfmJHQjUrU59",
+              "image": "assets/items/cocada-cremosa.jpg"
             },
             {
               "place": 5,
-              "name": "Cheese Cake",
-              "emoji": "🧀"
+              "name": "Cheese Cake Factory",
+              "dish": "Cheese Cake",
+              "emoji": "🧀",
+              "flag": "🇺🇸",
+              "link": "https://maps.app.goo.gl/WkwJ47suP8Sj1UGp6",
+              "image": "assets/items/cheesecake-factory.jpg"
             }
           ]
         },
@@ -231,30 +313,48 @@
           "winners": [
             {
               "place": 1,
-              "name": "Chocolate Quente",
-              "location": "Sintra, Portugal",
-              "emoji": "☕"
+              "name": "ALE HOP",
+              "dish": "Cocholate Quente",
+              "link": "https://maps.app.goo.gl/bWTmWFd3HTzSkbiNA",
+              "emoji": "☕",
+              "flag": "🇵🇹",
+                "image": "assets/items/chocolate-quente-alehop.jpg"
             },
             {
               "place": 2,
-              "name": "Vinho do Porto",
-              "emoji": "🍷"
+              "dish": "Vinho do Porto",
+              "name": "Bistro Gato Pardo",
+              "link": "https://maps.app.goo.gl/EqP45DzoLABfKpoA7",
+              "flag": "🇵🇹",
+              "emoji": "🍷",
+              "image": "assets/items/vinho-porto.jpg"
             },
             {
               "place": 3,
-              "name": "Mio Cherin Bão",
-              "emoji": "🍹"
+              "name": "Cherin Bão",
+              "dish": "Café Mió",
+              "emoji": "🍹",
+              "link": "https://maps.app.goo.gl/c8nByqoLk7LVq7xFA",
+              "flag": "🇧🇷",
+              "image": "assets/items/cafe-mio-cherin-bao.jpg"
             },
             {
               "place": 4,
-              "name": "Barão",
+              "name": "Barão Buffalo Wings",
               "dish": "Smoothie",
-              "emoji": "🥤"
+              "emoji": "🥤",
+              "link": "https://maps.app.goo.gl/e19aXqgvRCvM4Yq38",
+              "flag": "🇧🇷",
+              "image": "assets/items/smoothie-barao.jpg"
             },
             {
               "place": 5,
               "name": "Hot Milk Café",
-              "emoji": "☕"
+              "emoji": "☕",
+              "link": "https://maps.app.goo.gl/S1CZCzrP6zx4u75Z6",
+              "dish": "Capuccino",
+              "flag": "🇬🇧",
+              "image": "assets/items/capuccino-hot-milk.jpg"
             }
           ]
         },
@@ -264,28 +364,47 @@
             {
               "place": 1,
               "name": "Denny's",
-              "emoji": "🥞"
+              "emoji": "🥞",
+              "dish": "Breakfast",
+              "link": "https://maps.app.goo.gl/p3i6Zpv4Lyq4dKbm8",
+              "flag": "🇺🇸",
+              "image": "assets/items/dennys-breakfast.jpg"
             },
             {
               "place": 2,
               "name": "China In Box",
-              "emoji": "🥡"
+              "dish": "Bowls",
+              "emoji": "🥡",
+              "link": "https://maps.app.goo.gl/zhFoVcGW32i8qM2s9",
+              "flag": "🇧🇷",
+              "image": "assets/items/china-in-box-bowls.jpg"
             },
             {
-              "place": 3,
-              "name": "O16",
-              "emoji": "🍕"
+              "place": 2,
+              "name": "016 Hamburgueria",
+              "emoji": "🍔",
+              "dish": "Smash Original",
+              "link": "https://maps.app.goo.gl/qEsuFyx4budwfZXr8",
+              "flag": "🇧🇷",
+              "image": "assets/items/o16-original.jpg"
             },
             {
               "place": 4,
-              "name": "Portinha",
+              "name": "E churrasqueria",
               "dish": "Bolinho de Bacalhau",
-              "emoji": "🐟"
+              "link": "https://maps.app.goo.gl/zbWj9SpQvZ4YLaJaA",
+              "emoji": "🧆",
+              "flag": "🇵🇹",
+              "image": "assets/items/bolinho-bacalhau.jpg"
             },
             {
               "place": 5,
-              "name": "Tony Montana",
-              "emoji": "🌮"
+              "name": "Tony Montana Pizzaria",
+              "dish": "Pizza",
+              "emoji": "🍕",
+              "link": "https://maps.app.goo.gl/V4Y5dGNt25QuxEjB9",
+              "flag": "🇧🇷",
+              "image": "assets/items/pizza-tony-montana.jpg"
             }
           ]
         }
@@ -300,35 +419,46 @@
             {
               "place": 1,
               "name": "Hai Visconde de Mauá",
+              "dish": "Escalope Mineiro",
               "emoji": "🍜",
-              "link": "https://maps.app.goo.gl/CyzKuJicPZgfTCTt5"
+              "link": "https://maps.app.goo.gl/CyzKuJicPZgfTCTt5",
+              "flag": "🇧🇷",
+              "image": "assets/items/escalope-mineiro-hai.jpg"
             },
             {
               "place": 2,
-              "name": "Poa Parrilla",
+              "name": "POA Parrilla",
+              "dish": "Bife de Chorizo",
               "emoji": "🥩",
-              "link": "https://maps.app.goo.gl/fQa6XgWcPzsVDPzT6"
+              "link": "https://maps.app.goo.gl/fQa6XgWcPzsVDPzT6",
+              "flag": "🇧🇷",
+              "image": "assets/items/bife-chorizo-poa.jpg"
             },
             {
               "place": 3,
-              "name": "Mar",
+              "name": "Restaurante Mar",
               "dish": "Vários",
               "emoji": "🦞",
-              "link": "https://maps.app.goo.gl/gtVgx4ceS1qbiHei6"
+              "link": "https://maps.app.goo.gl/gtVgx4ceS1qbiHei6",
+              "flag": "🇧🇷",
+              "image": "assets/items/mar-restaurante.jpg"
             },
             {
               "place": 4,
               "name": "Marina Bay",
               "dish": "Paella",
               "emoji": "🍽️",
-              "link": "https://maps.app.goo.gl/iCTCFVEsZoTPcioz5"
+              "link": "https://maps.app.goo.gl/iCTCFVEsZoTPcioz5",
+              "flag": "🇪🇸",
+              "image": "assets/items/paella.jpg"
             },
             {
               "place": 5,
               "name": "Lê Dome",
               "dish": "Bœuf Bourguignon",
               "emoji": "🇫🇷",
-              "link": "https://maps.app.goo.gl/3PjsaK83yYcwKdna6"
+              "link": "https://maps.app.goo.gl/3PjsaK83yYcwKdna6",
+              "image": "assets/items/boeuf-bourguignon.jpg"
             }
           ]
         },
@@ -353,11 +483,20 @@
             },
             {
               "place": 3,
-              "name": "Paris - França",
+              "name": "La Maison du Chocolat",
               "dish": "Macarons",
               "image": "assets/items/macarons.jpg",
               "emoji": "🥐",
               "link": "https://maps.app.goo.gl/k9yxhnX257W2t9NQ7"
+            },
+            {
+              "place": 4,
+              "name": "POA Parrilla",
+              "dish": "Torta de Alfajor",
+              "emoji": "🍰",
+              "link": "https://maps.app.goo.gl/fQa6XgWcPzsVDPzT6",
+              "flag": "🇧🇷",
+              "image": "assets/items/torta-alfajor.jpg"
             },
             {
               "place": 4,
@@ -374,38 +513,43 @@
           "winners": [
             {
               "place": 1,
-              "name": "Fait Maison",
+              "name": "Fait Maison Salon de Thé",
               "dish": "Mojito",
               "emoji": "🍸",
-              "link": "https://maps.app.goo.gl/U4AHt6NBDaL99ePr7"
+              "link": "https://maps.app.goo.gl/U4AHt6NBDaL99ePr7",
+              "image": "assets/items/mojito.jpg"
             },
             {
               "place": 2,
               "name": "Antic Cafè Espanyol",
               "dish": "Lambrusco Dell'Emilia",
               "emoji": "🍷",
-              "link": "https://maps.app.goo.gl/fi9B4YGeoqdiPv3T9"
+              "link": "https://maps.app.goo.gl/fi9B4YGeoqdiPv3T9",
+              "image": "assets/items/lambrusco.jpg"
             },
             {
               "place": 3,
               "name": "Tambo",
               "dish": "Chicha Morada",
               "emoji": "🌽",
-              "link": "https://maps.app.goo.gl/atAdmjPM5UVeJVhU9"
+              "link": "https://maps.app.goo.gl/atAdmjPM5UVeJVhU9",
+              "image": "assets/items/chicha-morada.jpg"
             },
             {
               "place": 4,
               "name": "Starbucks",
               "dish": "Chestnut Praline Latte",
               "emoji": "☕",
-              "link": "https://maps.app.goo.gl/iX9vd2drCQpvxqcg8"
+              "link": "https://maps.app.goo.gl/iX9vd2drCQpvxqcg8",
+              "image": "assets/items/chestnut-praline-latte.jpg"
             },
             {
               "place": 5,
               "name": "Floribal",
               "dish": "Chocolate Quente",
               "emoji": "☕",
-              "link": "https://maps.app.goo.gl/ewUjH7QzZevKfXuD6"
+              "link": "https://maps.app.goo.gl/ewUjH7QzZevKfXuD6",
+              "image": "assets/items/chocolate-quente-floribal.jpg"
             }
           ]
         },
@@ -417,28 +561,41 @@
               "name": "Nando's",
               "emoji": "🍗",
               "dish": "Peri-Peri Chicken Wings",
-              "link": "https://maps.app.goo.gl/PTPMtZwdEcUApjpx7"
+              "link": "https://maps.app.goo.gl/PTPMtZwdEcUApjpx7",
+              "image": "assets/items/peri-peri-chicken.jpg"
             },
             {
               "place": 2,
               "name": "016 Hamburgueria",
               "emoji": "🍕",
               "dish": "Smash Original",
-              "link": "https://maps.app.goo.gl/qEsuFyx4budwfZXr8"
+              "link": "https://maps.app.goo.gl/qEsuFyx4budwfZXr8",
+              "image": "assets/items/o16-original.jpg",
+              "flag": "🇧🇷"
             },
             {
               "place": 3,
               "name": "Sabor e Lenha",
               "dish": "Rodízio de massas",
               "emoji": "🍖",
-              "link": "https://maps.app.goo.gl/xBAe9FNJb6Wu8qSi7"
+              "link": "https://maps.app.goo.gl/xBAe9FNJb6Wu8qSi7",
+              "image": "assets/items/rodizio-massas.jpg"
             },
             {
               "place": 4,
               "name": "Five Guys",
               "dish": "Cheeseburger",
               "emoji": "🍔",
-              "link": "https://maps.app.goo.gl/BfaxsMJPc4VBJBJc6"
+              "link": "https://maps.app.goo.gl/BfaxsMJPc4VBJBJc6",
+              "image": "assets/items/five-guys-cheeseburger.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Pappa John's",
+              "dish": "Pizza",
+              "emoji": "🍕",
+              "link": "https://maps.app.goo.gl/Wx4jWii5JkiuL7aZ6",
+              "image": "assets/items/pappa-johns-pizza.jpg"
             }
           ]
         }
