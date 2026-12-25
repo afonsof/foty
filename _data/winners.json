@@ -444,13 +444,15 @@
               "emoji": "🍕",
               "link": "https://www.google.com/maps/search/Neon+Pizzaria+Taubat%C3%A9",
               "location": "Taubaté",
-              "flag": "🇧🇷"
+              "flag": "🇧🇷",
+              "image": "assets/items/pizza-neon.jpeg"
             },
             {
               "place": 5,
               "name": "Mini Calzone",
               "emoji": "🫓",
-              "flag": "🇧🇷"
+              "flag": "🇧🇷",
+              "image": "assets/items/mini-kalzone.jpeg"
             }
           ]
         }
