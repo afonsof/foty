@@ -344,7 +344,6 @@
               "image": "assets/items/empanada-doce-de-leite.jpeg",
               "link": "https://maps.app.goo.gl/B8p4mZQuy5RZ65ZKA",
               "location": "Mairiporã"
-
             },
             {
               "place": 4,
@@ -419,13 +418,15 @@
               "emoji": "🍕",
               "link": "https://www.google.com/maps/@-26.27781420,-48.85104510,17z",
               "location": "Joinville",
-              "flag": "🇧🇷"
+              "flag": "🇧🇷",
+              "image": "assets/items/nappo-pizza.jpeg"
             },
             {
               "place": 2,
               "name": "Pão de Queijo com Frango e Quiabo",
               "emoji": "🧀",
-              "flag": "🇧🇷"
+              "flag": "🇧🇷",
+              "image": "assets/items/pao-de-queijo-frango-quiabo.jpeg"
             },
             {
               "place": 3,
@@ -433,7 +434,9 @@
               "name": "Dorama Asian Food",
               "emoji": "🥢",
               "location": "São Paulo",
-              "flag": "🇧🇷"            },
+              "flag": "🇧🇷",
+              "image": "assets/items/dorama-obento.jpeg"
+            },
             {
               "place": 4,
               "name": "Pizza Neon",
@@ -1056,4 +1059,3 @@
     }
   ]
 }
-
