@@ -1,6 +1,261 @@
 {
   "years": [
     {
+      "year": 2026,
+      "categories": [
+        {
+          "id": "restaurante",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Cazé",
+              "dish": "Nhoque com carne",
+              "emoji": "🍝",
+              "flag": "🇧🇷",
+              "image": "assets/items/nhoque-caze.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Bodega Mané",
+              "dish": "Paçoca de carne e peixe meca",
+              "emoji": "🐟",
+              "link": "https://www.google.com/maps/search/?api=1&query=-5.8204,-35.2291",
+              "flag": "🇧🇷",
+              "image": "assets/items/pacoca-peixe-bodega-mane.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Ça-Va",
+              "dish": "Bife com aligot",
+              "emoji": "🥩",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.5603889,-46.6562083",
+              "flag": "🇧🇷",
+              "image": "assets/items/bife-aligot-ca-va.jpg"
+            },
+            {
+              "place": 4,
+              "name": "Vô Zé",
+              "dish": "Parmegiana do Urso",
+              "emoji": "🧀",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.4563417,-45.0605",
+              "flag": "🇧🇷",
+              "image": "assets/items/parmegiana-vo-ze.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Bráz Trattoria",
+              "dish": "Bife fatiado com nhoque",
+              "emoji": "🥩",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.5609167,-46.6602778",
+              "flag": "🇧🇷",
+              "image": "assets/items/bife-nhoque-braz.jpg"
+            }
+          ]
+        },
+        {
+          "id": "sobremesa",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Ziani Gastronomia",
+              "dish": "Empanada de doce de leite com sorvete",
+              "emoji": "🥟",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.3747278,-46.6378056",
+              "flag": "🇧🇷",
+              "image": "assets/items/empanada-doce-ziani.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Nelita",
+              "dish": "Bolo de chocolate Matilda com calda",
+              "emoji": "🍰",
+              "link": "https://www.google.com/maps/search/?api=1&query=Nelita+MAG+Market+Taste+S%C3%A3o+Paulo+Parque+Villa-Lobos",
+              "flag": "🇧🇷",
+              "image": "assets/items/bolo-matilda-nelita.jpg"
+            },
+            {
+              "place": 3,
+              "name": "Krispy Kreme",
+              "dish": "Donut",
+              "emoji": "🍩",
+              "flag": "🇧🇷",
+              "image": "assets/items/donut-krispy-kreme.jpg"
+            },
+            {
+              "place": 4,
+              "name": "Mukli Alfajores",
+              "dish": "Bocaditos",
+              "emoji": "🍫",
+              "link": "https://www.google.com/maps/search/?api=1&query=Mukli+Alfajores+Gramado+RS",
+              "flag": "🇧🇷",
+              "image": "assets/items/bocaditos-mukli.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Granado",
+              "dish": "Gelato",
+              "emoji": "🍦",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.5636111,-46.6570833",
+              "flag": "🇧🇷",
+              "image": "assets/items/gelato-granado.jpg"
+            },
+            {
+              "place": 5,
+              "name": "O Lavandário",
+              "dish": "Gelato",
+              "emoji": "🍨",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.129725,-44.9310333",
+              "flag": "🇧🇷",
+              "image": "assets/items/gelato-lavandario.jpg"
+            }
+          ]
+        },
+        {
+          "id": "bebida",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Natal",
+              "dish": "Cajuína São Geraldo",
+              "emoji": "🥤",
+              "link": "https://www.google.com/maps/search/?api=1&query=Caju%C3%ADna+S%C3%A3o+Geraldo+Natal+RN",
+              "flag": "🇧🇷",
+              "image": "assets/items/cajuina-sao-geraldo.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Mukli Alfajores",
+              "dish": "Chocolate quente",
+              "emoji": "☕",
+              "link": "https://www.google.com/maps/search/?api=1&query=Mukli+Alfajores+Gramado+RS",
+              "flag": "🇧🇷",
+              "image": "assets/items/chocolate-quente-mukli.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Starbucks",
+              "dish": "White Mocha",
+              "emoji": "☕",
+              "link": "https://www.google.com/maps/search/?api=1&query=Starbucks",
+              "flag": "🇧🇷",
+              "image": "assets/items/white-mocha-starbucks.jpg"
+            },
+            {
+              "place": 4,
+              "name": "La Concha",
+              "dish": "Chicha morada",
+              "emoji": "🌽",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.4694861,-45.0658056",
+              "flag": "🇧🇷",
+              "image": "assets/items/chicha-morada-la-concha.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Red Bull",
+              "dish": "Winter Edition Blueberry & Baunilha",
+              "emoji": "🫐",
+              "flag": "🇧🇷",
+              "image": "assets/items/red-bull-winter-blueberry-baunilha.jpg"
+            }
+          ]
+        },
+        {
+          "id": "fastfood",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Bráz Trattoria",
+              "dish": "Pizza margherita",
+              "emoji": "🍕",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.5609167,-46.6602778",
+              "flag": "🇧🇷",
+              "image": "assets/items/pizza-margherita-braz.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Vô Zé",
+              "dish": "Batata com brisket",
+              "emoji": "🥔",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.4563417,-45.0605",
+              "flag": "🇧🇷",
+              "image": "assets/items/batata-brisket-vo-ze.jpg"
+            },
+            {
+              "place": 3,
+              "name": "Famito Crepes",
+              "dish": "Crepe de frango",
+              "emoji": "🌯",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.0114194,-45.5470278",
+              "flag": "🇧🇷",
+              "image": "assets/items/crepe-frango-famito.jpg"
+            },
+            {
+              "place": 3,
+              "name": "Savá",
+              "dish": "Pastel de ceviche de salmão",
+              "emoji": "🐟",
+              "flag": "🇧🇷",
+              "image": "assets/items/pastel-ceviche-sava.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Ziani Gastronomia",
+              "dish": "Empanadas salgadas",
+              "emoji": "🥟",
+              "link": "https://www.google.com/maps/search/?api=1&query=-23.3747278,-46.6378056",
+              "flag": "🇧🇷",
+              "image": "assets/items/empanadas-ziani.jpg"
+            }
+          ]
+        },
+        {
+          "id": "feito-em-casa",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Feito em casa",
+              "dish": "Bolo de mirtilo com limão siciliano",
+              "emoji": "🫐",
+              "flag": "🇧🇷",
+              "image": "assets/items/bolo-mirtilo-limao-siciliano.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Feito em casa",
+              "dish": "Costela com salada e fritas",
+              "emoji": "🍖",
+              "flag": "🇧🇷",
+              "image": "assets/items/costela-feito-em-casa.jpg"
+            },
+            {
+              "place": 2,
+              "name": "Feito em casa",
+              "dish": "Jantar árabe",
+              "emoji": "🧆",
+              "flag": "🇧🇷",
+              "image": "assets/items/jantar-arabe.jpg"
+            },
+            {
+              "place": 4,
+              "name": "Feito em casa",
+              "dish": "Panquecas com frutas e doces",
+              "emoji": "🥞",
+              "flag": "🇧🇷",
+              "image": "assets/items/panquecas-frutas-doces.jpg"
+            },
+            {
+              "place": 5,
+              "name": "Feito em casa",
+              "dish": "Bruschetta de camarão",
+              "emoji": "🍤",
+              "flag": "🇧🇷",
+              "image": "assets/items/bruschetta-camarao.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "year": 2024,
       "categories": [
         {

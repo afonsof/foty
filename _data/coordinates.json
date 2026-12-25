@@ -47,6 +47,15 @@
     "https://maps.app.goo.gl/ewUjH7QzZevKfXuD6": [-50.8742061, -29.3782848],
     "https://maps.app.goo.gl/PTPMtZwdEcUApjpx7": [-0.137777, 51.510556],
     "https://maps.app.goo.gl/xBAe9FNJb6Wu8qSi7": [-44.1704417, -22.5475947],
-    "https://maps.app.goo.gl/BfaxsMJPc4VBJBJc6": [-0.1243629, 51.5085198]
+    "https://maps.app.goo.gl/BfaxsMJPc4VBJBJc6": [-0.1243629, 51.5085198],
+    "https://www.google.com/maps/search/?api=1&query=-23.3747278,-46.6378056": [-46.6378056, -23.3747278],
+    "https://www.google.com/maps/search/?api=1&query=-23.5609167,-46.6602778": [-46.6602778, -23.5609167],
+    "https://www.google.com/maps/search/?api=1&query=-23.4563417,-45.0605": [-45.0605, -23.4563417],
+    "https://www.google.com/maps/search/?api=1&query=-5.8204,-35.2291": [-35.2291, -5.8204],
+    "https://www.google.com/maps/search/?api=1&query=-23.5603889,-46.6562083": [-46.6562083, -23.5603889],
+    "https://www.google.com/maps/search/?api=1&query=-23.5636111,-46.6570833": [-46.6570833, -23.5636111],
+    "https://www.google.com/maps/search/?api=1&query=-23.129725,-44.9310333": [-44.9310333, -23.129725],
+    "https://www.google.com/maps/search/?api=1&query=-23.4694861,-45.0658056": [-45.0658056, -23.4694861],
+    "https://www.google.com/maps/search/?api=1&query=-23.0114194,-45.5470278": [-45.5470278, -23.0114194]
   }
 }
