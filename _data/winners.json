@@ -256,6 +256,204 @@
       ]
     },
     {
+      "year": 2025,
+      "categories": [
+        {
+          "id": "restaurante",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Ópera Arte",
+              "dish": "Nhoque à la Caruso",
+              "emoji": "🍝",
+              "location": "Curitiba",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/fgMkgPo2sBKgNmy37",
+              "image": "assets/items/opera.jpeg"
+            },
+            {
+              "place": 2,
+              "name": "Batel Grill",
+              "dish": "Strogonoff de Camarão",
+              "emoji": "🦐",
+              "location": "Curitiba",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/AcHuj8JRBq3UiUcHA",
+              "image": "assets/items/strogonoff-batel.jpeg"
+            },
+            {
+              "place": 3,
+              "name": "Shey - Joaquina Bar",
+              "dish": "Filé Mignon Bourguignon com Aligot",
+              "emoji": "🥩",
+              "location": "Florianópolis",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/fDjU4ktomW7xiBbd7",
+              "image": "assets/items/file-aligot-floripa.jpeg"
+            },
+            {
+              "place": 4,
+              "name": "Japa na Chapa",
+              "dish": "Yakisoba",
+              "emoji": "🍜",
+              "link": "https://maps.app.goo.gl/YHNnx16UaaxhrChVA",
+              "location": "Taubaté",
+              "flag": "🇧🇷",
+              "image": "assets/items/yakisoba-japa-na-chapa.jpeg"
+            },
+            {
+              "place": 5,
+              "name": "O Beco Gastronômico",
+              "dish": "Steak Au Poivre com Palmitos Grelhados",
+              "emoji": "🥩",
+              "link": "https://maps.app.goo.gl/p8Z57LqaqfnJaYLq7",
+              "flag": "🇧🇷",
+              "image": "assets/items/file-poivre-beco.jpeg"
+            }
+          ]
+        },
+        {
+          "id": "sobremesa",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Senac Café Escola Jardim Botânico",
+              "dish": "Torta Trufada de Cereja",
+              "emoji": "🎂",
+              "location": "Curitiba",
+              "flag": "🇧🇷",
+              "image": "assets/items/torta-trufada-cereja.jpeg",
+              "link": "https://maps.app.goo.gl/UQMfjko6vy71hcjW9"
+            },
+            {
+              "place": 2,
+              "name": "London Coffee Station",
+              "dish": "Caramel Pancakes",
+              "emoji": "🥞",
+              "location": "São Paulo",
+              "flag": "🇧🇷",
+              "image": "assets/items/panqueca.jpeg",
+              "link": "https://maps.app.goo.gl/Y5u8fH8B1JKzFjoD9"
+            },
+            {
+              "place": 3,
+              "name": "Clube Carvão e Cia",
+              "dish": "Empanada de Doce de Leite",
+              "emoji": "🥟",
+              "flag": "🇧🇷",
+              "image": "assets/items/empanada-doce-de-leite.jpeg",
+              "link": "https://maps.app.goo.gl/B8p4mZQuy5RZ65ZKA",
+              "location": "Mairiporã"
+
+            },
+            {
+              "place": 4,
+              "name": "Do Afonso",
+              "dish": "Sorvete Chocolate Branco Caramelizado",
+              "emoji": "🍦",
+              "flag": "🇧🇷",
+              "image": "assets/items/gold-ice-cream.jpeg",
+              "link": "https://afonsof.substack.com/p/receita-sorvete-de-chocolate-branco",
+              "location": "Barra Mansa"
+            },
+            {
+              "place": 5,
+              "name": "Amalfi Sorvetes",
+              "dish": "Sorbet No Limão",
+              "emoji": "🍦",
+              "location": "São Paulo",
+              "flag": "🇧🇷",
+              "image": "assets/items/sorbet-limao.jpeg",
+              "link": "https://maps.app.goo.gl/Ph7i3H91vYnJ938N9"
+            }
+          ]
+        },
+        {
+          "id": "bebida",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Bob's",
+              "dish": "Milkshake",
+              "emoji": "🥤",
+              "flag": "🇧🇷",
+              "image": "assets/items/milkshake-bobs.jpeg",
+              "link": "https://maps.app.goo.gl/dBSsbA6hMyYs22aHA"
+            },
+            {
+              "place": 2,
+              "name": "the coffee.",
+              "dish": "Iced Vanilla",
+              "emoji": "☕",
+              "flag": "🇧🇷",
+              "link": "https://maps.app.goo.gl/rf31JW9u1caFBxbY9",
+              "image": "assets/items/iced-vanilla.jpeg"
+            },
+            {
+              "place": 3,
+              "dish": "Avelã Caramel Latte",
+              "name": "Starbucks",
+              "emoji": "☕",
+              "flag": "🇧🇷",
+              "image": "assets/items/avela-caramel-latte.jpeg"
+            },
+            {
+              "place": 4,
+              "name": "Casa de Sucos",
+              "dish": "Creme de Açaí",
+              "location": "Brumadinho",
+              "emoji": "🍇",
+              "flag": "🇧🇷",
+              "image": "assets/items/acai.jpeg",
+              "link": "https://maps.app.goo.gl/xugcYZ4tEvLXL2Fw9"
+            }
+          ]
+        },
+        {
+          "id": "fastfood",
+          "winners": [
+            {
+              "place": 1,
+              "name": "Nappo Pizza",
+              "dish": "Pizza",
+              "emoji": "🍕",
+              "link": "https://www.google.com/maps/@-26.27781420,-48.85104510,17z",
+              "location": "Joinville",
+              "flag": "🇧🇷"
+            },
+            {
+              "place": 2,
+              "name": "Pão de Queijo com Frango e Quiabo",
+              "emoji": "🧀",
+              "flag": "🇧🇷"
+            },
+            {
+              "place": 3,
+              "dish": "Obentô Yakisoba",
+              "name": "Dorama Asian Food",
+              "emoji": "🥢",
+              "location": "São Paulo",
+              "flag": "🇧🇷"            },
+            {
+              "place": 4,
+              "name": "Pizza Neon",
+              "dish": "Pizza",
+              "emoji": "🍕",
+              "link": "https://www.google.com/maps/search/Neon+Pizzaria+Taubat%C3%A9",
+              "location": "Taubaté",
+              "flag": "🇧🇷"
+            },
+            {
+              "place": 5,
+              "name": "Mini Calzone",
+              "emoji": "🫓",
+              "flag": "🇧🇷"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "year": 2024,
       "categories": [
         {
@@ -454,7 +652,7 @@
               "emoji": "🥖",
               "link": "https://maps.app.goo.gl/yX8D1aB2GLdWy5o28",
               "flag": "🇺🇸",
-                "image": "assets/items/grilled-corn.jpg"
+              "image": "assets/items/grilled-corn.jpg"
             }
           ]
         }
@@ -541,7 +739,7 @@
               "name": "Pastéis de Belém",
               "emoji": "🥧",
               "flag": "🇵🇹",
-                "image": "assets/items/pastel-belem.jpg"
+              "image": "assets/items/pastel-belem.jpg"
             },
             {
               "place": 4,
@@ -573,7 +771,7 @@
               "link": "https://maps.app.goo.gl/bWTmWFd3HTzSkbiNA",
               "emoji": "☕",
               "flag": "🇵🇹",
-                "image": "assets/items/chocolate-quente-alehop.jpg"
+              "image": "assets/items/chocolate-quente-alehop.jpg"
             },
             {
               "place": 2,
